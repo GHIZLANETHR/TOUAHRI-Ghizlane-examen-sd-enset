@@ -6,6 +6,10 @@ spring:
   application:
     name: beneficiary-service
 
+  cloud:
+    config:
+      enabled: false
+
   datasource:
     url: jdbc:h2:mem:beneficiary_db
     driver-class-name: org.h2.Driver
@@ -30,9 +34,10 @@ axon:
     servers: localhost:8124
 
 eureka:
-  client:
-    service-url:
-      defaultZone: http://localhost:8761/eureka/
+    client:
+      enabled: false
+
+
 
 springdoc:
   swagger-ui:

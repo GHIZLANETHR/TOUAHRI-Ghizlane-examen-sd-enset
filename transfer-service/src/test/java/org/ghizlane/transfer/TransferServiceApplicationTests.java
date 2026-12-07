@@ -1,4 +1,4 @@
-package org.ghizlane.transferservice;
+package org.ghizlane.transfer;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
