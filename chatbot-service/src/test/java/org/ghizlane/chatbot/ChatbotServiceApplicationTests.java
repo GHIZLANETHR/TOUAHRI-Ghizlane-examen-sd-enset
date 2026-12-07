@@ -1,4 +1,4 @@
-package org.ghizlane.chatbotservice;
+package org.ghizlane.chatbot;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
