@@ -1,4 +1,4 @@
-package org.ghizlane.beneficiaryservice;
+package org.ghizlane.beneficiary;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

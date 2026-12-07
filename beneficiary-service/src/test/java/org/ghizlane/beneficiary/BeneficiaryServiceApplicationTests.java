@@ -1,4 +1,4 @@
-package org.ghizlane.beneficiaryservice;
+package org.ghizlane.beneficiary;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

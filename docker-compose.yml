@@ -1,0 +1,18 @@
+services:
+
+  axon-server:
+    image: axoniq/axonserver:2025.2.0
+    container_name: banking-axon-server
+    restart: unless-stopped
+    ports:
+      - "8024:8024"
+      - "8124:8124"
+    environment:
+      AXONIQ_AXONSERVER_STANDALONE: "true"
+    volumes:
+      - axon_data:/axonserver/data
+      - axon_events:/axonserver/events
+
+volumes:
+  axon_data:
+  axon_events:
