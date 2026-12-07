@@ -24,3 +24,11 @@ export const createTransfer = async (
 export const deleteTransfer = async (id: string): Promise<void> => {
     await api.delete(`/transfers/${id}`);
 };
+
+// Export objet pour les composants utilisant transferService
+export const transferService = {
+    getTransfers,
+    getTransferById,
+    createTransfer,
+    deleteTransfer
+};

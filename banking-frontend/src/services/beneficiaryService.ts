@@ -24,3 +24,11 @@ export const createBeneficiary = async (
 export const deleteBeneficiary = async (id: string): Promise<void> => {
     await api.delete(`/beneficiaries/${id}`);
 };
+
+// Export objet pour les composants qui utilisent beneficiaryService
+export const beneficiaryService = {
+    getBeneficiaries,
+    getBeneficiaryById,
+    createBeneficiary,
+    deleteBeneficiary
+};
